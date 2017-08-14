@@ -8,10 +8,16 @@ v1.0.0 以降の方向性についてのブレインなんとか
 
         ![](https://farm4.staticflickr.com/3204/3128121168_5582edab0f_z.jpg)
 * 小型化
-    * 現在: 126 x 37 x 20 mm
+    * 筐体
+        * 現: 126 x 37 x 20 mm
     * バッテリー(4.5v) 小型化 
         * 現 `単5電池(N, LR1)` 3本 → Li-Ion(Po) 等
-    * 
+            * Li-Po 
+    * スピーカーの小型化
+        * 現: [100均のピアノ](https://www.youtube.com/watch?v=u1ls8vt2icA) から流用
+            * ？ ⌀26 x 9 mm, 8ohm, 0.25W あたり 
+        * 新: [基板取付用小型ダイナミックスピーカ](http://akizukidenshi.com/catalog/g/gP-10129/) 9x5mm
+        * 新: 長方形のやつ
 * 大型化
     * 身の回りにある大きいものの例 CVN-65 342 m × 40 m × 12 m
 * DJジャバ
