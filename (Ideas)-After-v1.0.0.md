@@ -3,6 +3,7 @@ v1.0.0 以降の方向性についてのブレインなんとか
 何でも書いてよい
 
 * 自走させる ([issue#4](/arigato-java/RealJavaButton/issues/4))
+* 回転する砲塔とコイルガンを付ける
 * 外見のリフォーム ([issue#1](/arigato-java/RealJavaButton/issues/1))
     * 参考: Apple Mouse Pro (ボタンがないマウス)
 
