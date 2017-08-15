@@ -13,6 +13,8 @@ v1.0.0 以降の方向性についてのブレインなんとか
     * 参考: Apple Mouse Pro (ボタンがないマウス)
 
         ![](https://farm4.staticflickr.com/3204/3128121168_5582edab0f_z.jpg)
+    * ノットジャバ
+        * 「ルビー」の文字と、gopher(golangのマスコット)が描かれている。筐体の色は金色。 
 * 押下感覚の向上:
     * 現: [オムロン D2FCマイクロスイッチ](https://www.zeecrear.com/?p=14832)
     * 新: CHERRY MX 互換の メカニカルスイッチ
