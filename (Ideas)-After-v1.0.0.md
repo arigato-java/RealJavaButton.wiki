@@ -43,7 +43,7 @@ v1.0.0 以降の方向性についてのブレインなんとか
         * 参考: オタマトーンテクノ( https://www.youtube.com/watch?v=eAMuO3R8Eqo )
     * ジャバマシーン:
         * サーキットベンディング的なプラグが付いていて、回すとアレする
-        * 参考: https://www.youtube.com/watch?v=SFag8Oye0os 
+        * 参考: [Circuit Bent Buddha Machine](https://www.youtube.com/watch?v=Bwm2RuMw_Cw)
 * 高速連打を可能に
     * 問題: ボタン押下時の再生反応が遅い。連打が難しい
          * 現在の音声マイコン直結では、押下でなく押上のタイミングで再生される
