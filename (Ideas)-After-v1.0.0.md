@@ -54,7 +54,9 @@ v1.0.0 以降の方向性についてのブレインなんとか
     * 別途、音声マイコンを制御するマイコンを組み込む
         * Arduino互換
             * Arduino Pro Mini(ATMEGA 328)
-            * Digispark(ATTINY85)
+            * 小さい: Digispark(ATTINY85)
+            * 小さい: [Trinket](https://www.switch-science.com/catalog/1500/) (ATTINY85)
+            * 超小さい: 8mm幅 [8pino](https://www.switch-science.com/catalog/2108/) (ATTINY85)
         * 等
 * トレードオフを作る
     * ボタンを押すとジャバできて嬉しいが、何かのトレードオフが必要
